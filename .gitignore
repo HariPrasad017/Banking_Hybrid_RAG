@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+models/
+vector_store/*
+!vector_store/.gitkeep
+.streamlit/secrets.toml

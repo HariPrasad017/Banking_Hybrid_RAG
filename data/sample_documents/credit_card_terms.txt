@@ -1,0 +1,11 @@
+FICTIONAL DEMONSTRATION DATA - Demo National Bank is not a real bank. These are not real rates or offers.
+
+Credit Card Types and Annual Fees. The Classic credit card has a joining fee of nil and an annual fee of Rs. 499, waived on yearly spends above Rs. 50,000. The Gold card has an annual fee of Rs. 1,499, waived above Rs. 2 lakh. The Platinum card has an annual fee of Rs. 4,999 with no waiver.
+
+Credit Card Eligibility. The primary cardholder must be 21 to 65 years old with a minimum annual income of Rs. 3 lakh.
+
+Interest and Finance Charges. Unpaid balances attract finance charges of 3.5% per month, which is 42% per annum. The interest free period is up to 48 days, only if the previous bill was paid in full.
+
+Payments and Late Fees. The minimum amount due is 5% of the statement balance. Late payment fees range from Rs. 100 to Rs. 1,200. Cash withdrawal attracts a fee of 2.5% or Rs. 500, whichever is higher, and interest from the day of withdrawal.
+
+Lost or Stolen Card. Report immediately through the app or the helpline to block the card. The cardholder has zero liability for fraudulent transactions reported within three days.

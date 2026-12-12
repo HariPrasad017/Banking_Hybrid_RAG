@@ -1,0 +1,11 @@
+FICTIONAL DEMONSTRATION DATA - Demo National Bank is not a real bank. These are not real rates or offers.
+
+Personal Loan Overview. A personal loan is an unsecured loan for needs such as weddings, travel, medical expenses or home repairs. No collateral or guarantor is required. Loan amounts range from Rs. 50,000 to Rs. 25,00,000.
+
+Personal Loan Eligibility. Applicants must be between 21 and 58 years of age. Salaried applicants need a minimum net monthly income of Rs. 25,000 and at least two years of total work experience, with one year at the current employer. Self-employed applicants need three years of business continuity. A credit score of 725 or above is preferred.
+
+Personal Loan Interest Rate. Interest ranges from 10.75% to 17.50% per annum on a reducing balance basis, depending on credit score, income and employer category.
+
+Personal Loan Repayment and Charges. The repayment tenure is 12 to 60 months. The processing fee is up to 2% of the loan amount plus taxes. Part prepayment is allowed after 12 EMIs. Foreclosure attracts a charge of 4% of the outstanding principal. A late EMI attracts penal charges of 2% per month on the overdue amount.
+
+Documents Required. Identity proof, address proof, last three salary slips, six months of bank statements and the latest income tax return.

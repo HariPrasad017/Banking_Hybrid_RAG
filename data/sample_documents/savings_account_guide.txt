@@ -1,0 +1,13 @@
+FICTIONAL DEMONSTRATION DATA - Demo National Bank is not a real bank. These are not real rates or offers.
+
+Savings Account Variants. The bank offers Basic, Regular, Premium and Senior Citizen savings accounts.
+
+Minimum Balance. The Regular savings account needs a monthly average balance of Rs. 5,000 in metro and urban branches and Rs. 2,000 in rural branches. The Premium account needs Rs. 50,000. The Basic account is a zero balance account.
+
+Non-Maintenance Charges. If the monthly average balance is not maintained, a charge of Rs. 100 to Rs. 400 per month applies, based on the shortfall.
+
+Savings Account Interest. Interest is 3.00% per annum on balances up to Rs. 50 lakh and 3.50% above that. It is calculated daily and credited quarterly.
+
+Debit Card and Transactions. A debit card has an annual fee of Rs. 200. Five free ATM transactions per month are allowed at other banks, after which Rs. 21 per transaction applies.
+
+Account Opening. Required documents are identity proof, address proof, PAN and a recent photograph. Video KYC is available. An account with no customer transactions for two years is classified as inoperative.

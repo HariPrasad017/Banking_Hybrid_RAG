@@ -1,0 +1,9 @@
+FICTIONAL DEMONSTRATION DATA - Demo National Bank is not a real bank. These are not real rates or offers.
+
+Interest Rate Summary effective 1 April 2026.
+
+Loan rates per annum. Home loan: 8.40% to 9.65% floating. Personal loan: 10.75% to 17.50% fixed. Education loan: 9.25% to 12.00% floating. Car loan: 8.90% to 11.20% fixed. Gold loan: 9.50% to 12.50%.
+
+Deposit rates per annum. Savings account: 3.00% to 3.50%. Fixed deposit for 7 to 180 days: 4.50% to 5.75%. Fixed deposit for 1 to 3 years: 6.80% to 7.10%. Senior citizens receive an additional 0.50% on fixed deposits.
+
+Floating rates are linked to the external benchmark lending rate and are reset every three months.
